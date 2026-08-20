@@ -1,0 +1,114 @@
+.pricing__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.pricing__card {
+  position: relative;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing__card--highlighted {
+  border-color: var(--accent-magenta);
+  box-shadow: 0 0 40px rgba(255, 61, 110, 0.12);
+}
+
+.pricing__badge {
+  position: absolute;
+  top: -12px;
+  left: 24px;
+  background: var(--accent-magenta);
+  color: #1a0510;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.pricing__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.pricing__price {
+  font-family: var(--font-mono);
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--accent-cyan);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.pricing__price span {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.pricing__description {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.pricing__features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+.pricing__features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  list-style: none;
+}
+
+.pricing__features svg {
+  flex-shrink: 0;
+  color: var(--accent-cyan);
+}
+
+.pricing__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 14px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.pricing__cta:hover {
+  border-color: var(--accent-cyan);
+  background: rgba(0, 240, 255, 0.06);
+}
+
+.pricing__card--highlighted .pricing__cta {
+  background: var(--accent-magenta);
+  border-color: var(--accent-magenta);
+  color: #1a0510;
+}
+
+@media (min-width: 720px) {
+  .pricing__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}

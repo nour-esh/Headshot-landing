@@ -1,0 +1,35 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.about__point {
+  padding: 28px 24px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius);
+}
+
+.about__point svg {
+  color: var(--accent-cyan);
+  margin-bottom: 16px;
+}
+
+.about__point h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.about__point p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+@media (min-width: 720px) {
+  .about__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
